@@ -1169,3 +1169,276 @@ window.ICAR_CHAPTERS = [
     ]
   ]
 ];
+window.ICAR_PRE_CHAPTERS = [
+  [
+    "1",
+    "General Knowledge",
+    [
+      [
+        "1.1 India and Neighbouring Countries",
+        [
+          "Indian History",
+          "Indian Culture and Heritage",
+          "Indian Geography",
+          "Geography of neighbouring countries",
+          "Indian Economy and Economic Science",
+          "Indian Polity and General Policy"
+        ]
+      ],
+      [
+        "1.2 General Awareness and Science",
+        [
+          "Environment and society",
+          "Everyday scientific observations and experience",
+          "Scientific aspects of daily life",
+          "General awareness of India and the world"
+        ]
+      ],
+      [
+        "1.3 Current Affairs and Scientific Research",
+        [
+          "Current events of national importance",
+          "Current events of international importance",
+          "Scientific and technological developments",
+          "Important research and innovations"
+        ]
+      ]
+    ]
+  ],
+  [
+    "2",
+    "General English",
+    [
+      [
+        "2.1 English Grammar and Usage",
+        [
+          "Parts of speech",
+          "Tenses",
+          "Subject-verb agreement",
+          "Articles and determiners",
+          "Prepositions and conjunctions",
+          "Active and passive voice",
+          "Direct and indirect speech",
+          "Sentence correction and error spotting"
+        ]
+      ],
+      [
+        "2.2 Vocabulary",
+        [
+          "Synonyms and antonyms",
+          "One-word substitutions",
+          "Idioms and phrases",
+          "Spelling and commonly confused words"
+        ]
+      ],
+      [
+        "2.3 Comprehension and Writing Ability",
+        [
+          "Reading comprehension",
+          "Understanding passages and inference",
+          "Sentence arrangement and cohesion",
+          "Basic writing ability",
+          "Correct use of English"
+        ]
+      ]
+    ]
+  ],
+  [
+    "3",
+    "Quantitative Aptitude",
+    [
+      [
+        "3.1 Number System and Arithmetic",
+        [
+          "Whole numbers, decimals and fractions",
+          "Relationship between numbers",
+          "Percentage",
+          "Ratio and proportion",
+          "Square roots",
+          "Averages",
+          "Simple and compound interest",
+          "Profit and loss",
+          "Discount",
+          "Partnership business",
+          "Mixture and alligation",
+          "Time and distance",
+          "Time and work"
+        ]
+      ],
+      [
+        "3.2 Algebra",
+        [
+          "Basic algebraic identities",
+          "Elementary surds",
+          "Graphs of linear equations"
+        ]
+      ],
+      [
+        "3.3 Geometry",
+        [
+          "Triangles and their centres",
+          "Congruence and similarity of triangles",
+          "Circle and its chords",
+          "Tangents to a circle",
+          "Angles subtended by chords",
+          "Common tangents to two or more circles",
+          "Quadrilaterals",
+          "Regular polygons"
+        ]
+      ],
+      [
+        "3.4 Mensuration",
+        [
+          "Right prism",
+          "Right circular cone",
+          "Right circular cylinder",
+          "Sphere and hemispheres",
+          "Rectangular parallelepiped",
+          "Regular right pyramid with triangular or square base"
+        ]
+      ],
+      [
+        "3.5 Trigonometry",
+        [
+          "Trigonometric ratios",
+          "Degree and radian measures",
+          "Standard identities",
+          "Complementary angles",
+          "Heights and distances"
+        ]
+      ],
+      [
+        "3.6 Data Interpretation",
+        [
+          "Histogram",
+          "Frequency polygon",
+          "Bar diagram",
+          "Pie chart"
+        ]
+      ]
+    ]
+  ],
+  [
+    "4",
+    "General Agriculture",
+    [
+      [
+        "4.1 Agro-ecosystems and Agronomy",
+        [
+          "Agro-ecosystems",
+          "Agronomic principles and practices",
+          "Agro-meteorology",
+          "Dryland farming",
+          "Agroforestry",
+          "Soil testing",
+          "Soil fertility management",
+          "Integrated farming systems",
+          "Climate change and its impact on Indian agriculture",
+          "Types and systems of farming and factors affecting them"
+        ]
+      ],
+      [
+        "4.2 Crop Diversity and Plant Science",
+        [
+          "Diversity of cereal crops",
+          "Diversity of pulse crops",
+          "Diversity of oilseed crops",
+          "Forage crops",
+          "Horticultural crops",
+          "Principles of plant breeding",
+          "Seed production",
+          "Tissue culture",
+          "Plant propagation techniques",
+          "Weeds and their management"
+        ]
+      ],
+      [
+        "4.3 Crop Diseases and Management",
+        [
+          "Major diseases of rice and their management",
+          "Major diseases of wheat and their management",
+          "Major diseases of maize and their management",
+          "Major diseases of sugarcane and their management",
+          "Major diseases of potato and their management",
+          "Major diseases of citrus and their management",
+          "Major diseases of papaya and their management"
+        ]
+      ],
+      [
+        "4.4 Animal Husbandry and Fisheries",
+        [
+          "Concept of animal breeding",
+          "Animal cloning",
+          "Basics of animal health",
+          "Livestock production",
+          "Poultry production",
+          "Duckery",
+          "Small ruminants",
+          "Bee keeping",
+          "Freshwater fish resources",
+          "Marine fish resources"
+        ]
+      ],
+      [
+        "4.5 Farm Machinery and Agricultural Technology",
+        [
+          "Farm machinery",
+          "Agri-energy",
+          "Ergonomics",
+          "Women-friendly equipment",
+          "Post-harvest technology",
+          "Information and Communication Technologies in agriculture"
+        ]
+      ],
+      [
+        "4.6 Agricultural Economics and Development",
+        [
+          "Agri-business",
+          "Socio-economic aspects of agriculture and allied sectors",
+          "Agricultural price policy",
+          "Crop insurance",
+          "Indigenous Knowledge Systems in Agriculture",
+          "NGO and self-help group approach for rural development",
+          "Human Resource Development in Agricultural Research",
+          "Role of co-operatives in agricultural economy",
+          "New Education Policy 2020"
+        ]
+      ],
+      [
+        "4.7 Agricultural Institutions and Extension",
+        [
+          "Role of ICAR in Indian agriculture",
+          "Role of NAARM",
+          "Role of Agricultural Universities",
+          "Role of Krishi Vigyan Kendras in dissemination of agricultural technologies"
+        ]
+      ],
+      [
+        "4.8 Agricultural Acts and Regulations",
+        [
+          "Regulation in agriculture",
+          "Seeds Act, 1966",
+          "Protection of Plant Varieties and Farmers’ Rights Act, 2001",
+          "Biological Diversity Act, 2002 and Amendment, 2023",
+          "Insecticides Act, 1968",
+          "Plant Quarantine (Order), 2003",
+          "National Biodiversity Authority",
+          "PPV&FR Authority",
+          "DPPQ&S"
+        ]
+      ],
+      [
+        "4.9 International Agricultural Organizations",
+        [
+          "CIMMYT",
+          "IRRI",
+          "ICRISAT",
+          "IITA",
+          "CIAT",
+          "IWMI",
+          "ICARDA"
+        ]
+      ]
+    ]
+  ]
+];
