@@ -1,7 +1,7 @@
 (()=>{
 const $=id=>document.getElementById(id), mains=window.ICAR_CHAPTERS||[], pre=window.ICAR_PRE_CHAPTERS||[];
 const cfg=window.APP_CONFIG||{};let sb=null,user=null,profile=null,mode='login',progress={},allStudents=[],active='pre',currentRevisionSubject='';
-const PDF_BUCKET='Documents',TEST_BUCKET='Tests',PDF_SUBJECTS=['General Knowledge','General English','Quantitative Aptitude','General Agriculture'];
+const PDF_BUCKET='Documents',TEST_BUCKET='Mock Tests',PDF_SUBJECTS=['General Knowledge','General English','Quantitative Aptitude','General Agriculture'];
 const sets=()=>active==='pre'?pre:mains, prefix=()=>active==='pre'?'pre-':'';
 const totalFor=arr=>arr.reduce((n,c)=>n+c[2].reduce((a,g)=>a+g[1].length,0),0);
 const total=()=>totalFor(sets());
